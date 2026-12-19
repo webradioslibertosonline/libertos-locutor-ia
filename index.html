@@ -883,6 +883,38 @@ footer{border-top:1px solid var(--line); background:#050506; padding:52px 0 44px
 </section>
 
 <!-- ================= FAQ ================= -->
+
+<section class="sec" id="teste-gratis" style="padding-top:20px">
+  <div style="max-width:640px;margin:0 auto;background:#141414;border:1px solid #333;border-top:4px solid #d40000;border-radius:16px;padding:32px;text-align:center">
+    <h2 style="margin:0 0 8px">Testar 7 dias grátis</h2>
+    <p>Preencha e receba na hora, no seu e-mail, o serial de teste, o link de download e o guia de configuração. Sem cartão, sem compromisso.</p>
+    <form id="form-teste" style="display:grid;gap:12px;margin-top:20px;text-align:left">
+      <input name="nome" required placeholder="Seu nome" autocomplete="name" style="padding:14px;border-radius:8px;border:1px solid #444;background:#0a0a0a;color:#fff;font-size:16px">
+      <input name="email" type="email" required placeholder="Seu melhor e-mail" autocomplete="email" style="padding:14px;border-radius:8px;border:1px solid #444;background:#0a0a0a;color:#fff;font-size:16px">
+      <input name="whatsapp" required placeholder="Seu WhatsApp com DDD" autocomplete="tel" inputmode="tel" style="padding:14px;border-radius:8px;border:1px solid #444;background:#0a0a0a;color:#fff;font-size:16px">
+      <button type="submit" style="background:#d40000;color:#fff;padding:16px;border:0;border-radius:8px;font-size:18px;font-weight:bold;cursor:pointer">Quero testar 7 dias grátis</button>
+      <p id="teste-msg" role="status" style="margin:0;text-align:center"></p>
+    </form>
+    <p style="margin-top:24px">▶ <a href="https://www.youtube.com/channel/UCgiUzM5Tv1ix7tinFnACLsg" target="_blank" rel="noopener" style="color:#ff5555;font-weight:bold">Assista no canal Rádio e TV na Prática e veja o que ele faz</a><br>
+    <a href="https://www.youtube.com/channel/UCgiUzM5Tv1ix7tinFnACLsg/videos" target="_blank" rel="noopener" style="color:#ff5555">Aulas tutoriais do Locutor IA, passo a passo</a></p>
+  </div>
+</section>
+<script>
+document.getElementById('form-teste').addEventListener('submit', async function(ev){
+  ev.preventDefault();
+  var msg=document.getElementById('teste-msg'); var btn=this.querySelector('button');
+  btn.disabled=true; btn.textContent='Enviando...'; msg.textContent='';
+  var dados={nome:this.nome.value,email:this.email.value,whatsapp:this.whatsapp.value};
+  try{
+    var r=await fetch('https://autodj-call-server.onrender.com/api/locutor/teste',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(dados)});
+    var j=await r.json();
+    msg.textContent=j.mensagem||j.error||'Algo deu errado. Chame no WhatsApp (34) 99926-9876.';
+    if(j.ok){this.reset();}
+  }catch(e){ msg.textContent='Servidor acordando... tente de novo em 1 minuto ou chame no WhatsApp (34) 99926-9876.'; }
+  btn.disabled=false; btn.textContent='Quero testar 7 dias grátis';
+});
+</script>
+
 <section class="sec" id="duvidas" style="padding-top:20px">
   <div class="wrap">
     <div class="sec-head center reveal">

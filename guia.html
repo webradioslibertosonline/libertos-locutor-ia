@@ -1,0 +1,72 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guia de configuração — Libertos Locutor IA</title>
+<style>body{background:#0a0a0a;color:#f2f2f2;font-family:Arial,Helvetica,sans-serif;margin:0;padding:24px}main{max-width:760px;margin:0 auto;background:#141414;border:1px solid #333;border-top:4px solid #d40000;border-radius:16px;padding:32px;line-height:1.6}h1{font-size:28px}h2{color:#ff5555;margin-top:36px}a{color:#ff5555}</style></head>
+<body><main><h1>Guia de configuração — Locutor IA</h1>
+<p>Guia completo, passo a passo e em linguagem simples, para configurar o <b>AutoDJ Host Locutor IA</b> ou o <b>Libertos Locutor IA</b> do zero até entrar ao vivo. Vale para os dois programas: o funcionamento é o mesmo, muda só o nome e a logo.</p>
+<p>Siga na ordem das guias do programa. Em cada guia, ao terminar, clique no botão <b>💾 Salvar</b> daquela guia antes de passar para a próxima.</p>
+<h2>1. Instalação e serial</h2>
+<p style="margin-left:20px">1. Instale o programa e abra.</p>
+<p style="margin-left:20px">2. Na primeira abertura, ele pede o <b>serial</b>. Cole o serial que você recebeu e ative.</p>
+<p style="margin-left:20px">3. Cada serial vale para <b>1 computador</b>. Se formatar o mesmo computador, pode usar o mesmo serial de novo.</p>
+<p style="margin-left:20px">4. Serial de <b>teste vale 7 dias da primeira ativação</b>: reinstalar no mesmo computador volta com os dias que restam, não ganha 7 dias novos, e vencido não revive.</p>
+<p style="margin-left:20px">5. Para trocar de computador: desative no programa antigo, na guia <b>Sobre</b>, ou peça a liberação do serial.</p>
+<h2>2. Guia Identidade — quem é a sua rádio</h2>
+<p>Preencha nome da rádio, estilo (gospel, sertanejo, infantil etc.) e cidade. É esse nome que o locutor fala no ar e que o ouvinte ouve na saudação do WhatsApp. Se a rádio for gospel, a saudação começa com <i>&quot;Olá, a Paz do Senhor Jesus Cristo! Você está na (nome da rádio)&quot;</i>. Salve.</p>
+<h2>3. Guia Programação — a grade do dia</h2>
+<p style="margin-left:20px">1. Adicione cada programação com nome, horário de início e fim e a <b>pasta das músicas</b> daquele programa (botão <b>Escolher pasta…</b>).</p>
+<p style="margin-left:20px">2. Confira se as pastas têm músicas suficientes: música tocada fica marcada e <b>só repete depois que todas da pasta tocarem</b> — a única exceção é pedido do ouvinte.</p>
+<p style="margin-left:20px">3. Salve. A troca de programação acontece sozinha no horário, com abertura do programa novo.</p>
+<h2>4. Guia Locutores IA — as vozes</h2>
+<p>Escolha de 1 a 4 locutores para o programa e a modalidade de voz:</p>
+<p style="margin-left:20px">• <b>Edge</b> — já vem pronta, sem conta e sem chave. Comece por ela.</p>
+<p style="margin-left:20px">• <b>Fish Audio</b> — sua conta no Fish: cole sua chave API e o ID de voz de cada locutor (o ID é o código no endereço da página da voz, depois de `fish.audio/m/`). Os IDs ficam salvos.</p>
+<p style="margin-left:20px">• <b>ElevenLabs</b> — sua conta no ElevenLabs: cole sua chave API e o ID de cada locutor. <b>No plano gratuito, só voz padrão (Default)</b> — voz da biblioteca dá o erro <i>&quot;Free users cannot use library voices via the API&quot;</i>, que não é falta de créditos nem problema da chave. Escolha em <b>Minhas Vozes → Tipo → Padrão</b> e copie o ID nos três pontinhos.</p>
+<p>Para ouvir uma voz, aperte o <b>▶</b> ao lado do nome. Se Fish/ElevenLabs ficar sem créditos, o programa volta sozinho para o Edge e a transmissão não para. Salve.</p>
+<h2>5. Guia Cérebro IA — falas criadas na hora (opcional, recomendado)</h2>
+<p style="margin-left:20px">1. Clique em <b>🌐 Acessar o Gemini</b> e crie sua <b>chave gratuita</b> com sua conta Google. Cada cliente usa a sua chave.</p>
+<p style="margin-left:20px">2. Cole a chave (as novas começam com <b>AQ</b>, é normal), confira com o olhinho 👁 e clique em <b>💾 Salvar chave</b>.</p>
+<p style="margin-left:20px">3. Clique em <b>🧠 Testar o cérebro agora</b>: ele responde com uma fala criada na hora.</p>
+<p style="margin-left:20px">4. Pronto, não precisa habilitar mais nada. Sem chave ou com o limite gratuito do dia acabado, ele volta ao repertório de frases e a rádio não para.</p>
+<h2>6. Guia Integração WhatsApp — pedidos pelo celular (opcional)</h2>
+<p>Use um <b>número exclusivo da rádio</b>, nunca o pessoal.</p>
+<p style="margin-left:20px">1. Salve o número com DDD, sem +55 (ex.: 34 99999-9999).</p>
+<p style="margin-left:20px">2. Clique em <b>📷 Conectar pelo QR Code</b> e escaneie com o celular <b>na conta do número da rádio</b> (se tem dois WhatsApps no aparelho, confira a conta antes). O QR expira rápido: escaneie logo que aparecer.</p>
+<p style="margin-left:20px">3. Toque em <b>🔌 Testar conexão</b> até mostrar ✅ conectado.</p>
+<p style="margin-left:20px">4. O ouvinte recebe o menu <b>1 - Pedido Musical · 2 - Falar com o Responsável · 3 - Dicas e sugestões</b>. No pedido, pergunta nome → cantor/banda → música → oferecer/homenagear. Pode pedir <b>por áudio</b>: o atendente ouve e entende; quem fala ao vivo é o locutor, com emoção. Assunto particular nunca vai ao ar.</p>
+<p style="margin-left:20px">5. Se um dia pedir o QR de novo, escaneie outra vez do mesmo jeito.</p>
+<p><b>Aviso:</b> é o método alternativo por QR Code, gratuito, com risco de o WhatsApp bloquear o número. Por isso, número exclusivo da rádio.</p>
+<h2>7. Guia Regras — quando cada coisa entra</h2>
+<p>Para clima, hora certa, anúncios, vinhetas, programetes, notícias e texto personalizado, escolha: desligado, a cada X músicas, X minutos ou X horas — e a quantidade.</p>
+<p style="margin-left:20px">• <b>Regra é obedecida ao pé da letra</b>: configurou 1 hora, entra 1 hora depois da última vez. Nada entra só porque o programa abriu.</p>
+<p style="margin-left:20px">• Locução e pedido têm prioridade: a locução fecha o bloco falando da música que tocou e da próxima; pedido entra logo depois da locução, no próximo bloco.</p>
+<p style="margin-left:20px">• Vinheta, comercial e anúncio não repetem até tocar todos da pasta, igual às músicas.</p>
+<p>Salve.</p>
+<h2>8. Guia Texto personalizado — seu anúncio</h2>
+<p>Escreva o texto (evento, anúncio, lembrete, divulgação), salve, e ligue a regra dele na guia <b>Regras</b>. Quer música baixinha por baixo? <b>🎵 Escolher música de fundo…</b>; <b>Remover</b> volta só à voz. Apagou o texto, para de anunciar.</p>
+<h2>9. Guia Servidor / Porta DJ — ligar na rádio</h2>
+<p>Preencha os dados da sua transmissão (servidor, porta, senha do DJ) e, para pedidos do painel, as chaves da API do painel: <b>chave pública</b> (identifica a rádio) e <b>chave de leitura</b> (secreta, nunca compartilhe). As duas ficam no painel, em <b>API</b> — nunca coloque a mesma chave nos dois campos. Salve.</p>
+<p>Dica: no painel sem campo de oferecimento, oriente o ouvinte a escrever a declaração no <b>campo e-mail</b> do pedido — o locutor lê de lá. E-mail de verdade ele ignora.</p>
+<h2>10. Guia RadioBoss — se você usa RadioBoss</h2>
+<p>Preencha endereço, porta e senha da API do RadioBoss e teste a conexão. O próximo bloco é entregue antes de a música terminar; se o RadioBoss parar sozinho ao vivo, o locutor aperta o play e avisa na tela.</p>
+<h2>11. Guia Prévia — ouvir antes de entrar</h2>
+<p>Ouça como o bloco vai soar antes de entrar ao vivo e ajuste vozes e regras se precisar.</p>
+<h2>12. Entrar ao vivo</h2>
+<p style="margin-left:20px">1. Espere uns segundinhos depois de abrir o programa, para ele deixar a abertura pronta.</p>
+<p style="margin-left:20px">2. Clique em <b>Entrar</b> (Porta DJ ou RadioBoss, conforme seu uso). O <b>AO VIVO</b> aparece.</p>
+<p style="margin-left:20px">3. Na tela você acompanha <b>Música Anterior → Música Atual → Próxima Música</b>.</p>
+<p style="margin-left:20px">4. Se a conexão cair e voltar, ele pede desculpas e continua de onde parou, sem abertura de novo.</p>
+<h2>13. Guia Sobre — versão, serial e atualização</h2>
+<p>Mostra versão, tipo de licença, dias restantes do teste e sua chave, com <b>Copiar</b>, <b>Trocar serial</b> e <b>Desativar neste computador</b>. Quando sair versão nova, o programa avisa ao abrir; também dá para conferir aqui em <b>Verificar atualizações</b>. A atualização instala por cima e mantém configurações, senhas e serial.</p>
+<h2>Senhas e chaves — cuidados</h2>
+<p style="margin-left:20px">• Onde for senha ou chave tem o olhinho 👁 para conferir o que colou.</p>
+<p style="margin-left:20px">• Senha salva aparece como pontinhos de propósito: fica guardada com segurança no Windows.</p>
+<p style="margin-left:20px">• Nunca envie chave API nem senha para ninguém. Para pedir ajuda, mande foto da mensagem de erro, sem mostrar a chave.</p>
+<h2>Se algo der errado</h2>
+<p style="margin-left:20px">1. Aperte o <b>▶</b> do locutor e leia a mensagem completa.</p>
+<p style="margin-left:20px">2. ElevenLabs: confira se a voz é <b>padrão</b>, não da biblioteca.</p>
+<p style="margin-left:20px">3. Confira a chave com o olhinho 👁, sem espaços no começo ou no fim.</p>
+<p style="margin-left:20px">4. WhatsApp não responde: <b>🔌 Testar conexão</b>; se pedir QR, escaneie na conta da rádio.</p>
+<p style="margin-left:20px">5. Continue o problema: foto da mensagem completa para o suporte, sem mostrar a chave.</p>
+<p style="margin-top:40px;text-align:center">▶ <a href="https://www.youtube.com/channel/UCgiUzM5Tv1ix7tinFnACLsg/videos">Aulas em vídeo no canal Rádio e TV na Prática</a><br>
+Suporte no WhatsApp (34) 99926-9876 — Equipe Libertos Locutor IA</p>
+</main></body></html>
